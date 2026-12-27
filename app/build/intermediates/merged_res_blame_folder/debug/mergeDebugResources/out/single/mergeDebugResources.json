@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.example.omrgrader.app-debug-62:/xml_file_paths.xml.flat",
+        "source": "com.example.omrgrader.app-main-64:/xml/file_paths.xml"
+    }
+]
